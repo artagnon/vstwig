@@ -140,9 +140,9 @@ __metadata:
   linkType: hard
 
 "@types/vscode@npm:^1.125.0":
-  version: 1.125.0
-  resolution: "@types/vscode@npm:1.125.0"
-  checksum: 10/f846a83f12ff3b62f170c2f58f57a64faf605f547cc52cee8b83862696d3a65ae299c7d5c1c031ab5c5396311b644c5d22a859831efbe012c2f04bb35952d73c
+  version: 1.150.0
+  resolution: "@types/vscode@npm:1.150.0"
+  checksum: 10/2aa2d348e86558266ebcfeabe5a230ab1d74025d4f50864ab6361ac510b81820f17a04638a2e862e27c36a9ebb82641846d8a92528a08f069218ed5612a54bc4
   languageName: node
   linkType: hard
 
