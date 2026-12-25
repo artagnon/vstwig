@@ -58,7 +58,7 @@
     "typescript": "^6.0.3",
     "vsce": "^2.15.0",
     "webpack": "^5.108.4",
-    "webpack-cli": "^7.2.1"
+    "webpack-cli": "^8.0.0"
   },
   "packageManager": "yarn@4.17.1"
 }
